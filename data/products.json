@@ -14761,5 +14761,47 @@
 "expansion": 6994,
 "kind": "sealed",
 "name": "Shyvana Champion Deck"
+},
+"927455": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Fury Rune"
+},
+"927468": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Calm Rune"
+},
+"927471": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Mind Rune"
+},
+"927474": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Body Rune"
+},
+"927476": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Chaos Rune"
+},
+"927479": {
+"added": "2026-12-08",
+"category": "Riftbound Single",
+"expansion": 6921,
+"kind": "single",
+"name": "Order Rune"
 }
 }
