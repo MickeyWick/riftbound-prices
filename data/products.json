@@ -14803,5 +14803,12 @@
 "expansion": 6921,
 "kind": "single",
 "name": "Order Rune"
+},
+"928430": {
+"added": "2026-12-11",
+"category": "Riftbound Riftbound Box Sets",
+"expansion": 6921,
+"kind": "sealed",
+"name": "Gift of the Rift Rune Pack (36 Runes)"
 }
 }
