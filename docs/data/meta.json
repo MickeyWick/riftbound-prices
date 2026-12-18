@@ -1,11 +1,11 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-17T11:40+00:00",
- "days_of_history": 23,
- "products": 2493,
+ "date": "2026-12-18",
+ "updated": "2026-12-18T11:18+00:00",
+ "days_of_history": 24,
+ "products": 2494,
  "watchlist": [],
  "warnings": [],
- "alerts": 3,
+ "alerts": 0,
  "movers_min_price": 1.0,
  "image_base": "https://openrift.app/media/cards/",
  "rarity_order": [
