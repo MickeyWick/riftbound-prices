@@ -1,7 +1,8 @@
-Riftbound price alerts for **2026-12-24** (Cardmarket trend price)
+Riftbound price alerts for **2026-12-25** (Cardmarket trend price)
 
 | | Card | Price | Change | Link |
 |---|---|---|---|---|
-| 📈 | Vendetta: Pre-Rift Event Kit | €105.47 | +253.6% since 2026-12-23 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=888354) |
+| 📈 | Unleashed Nexus Night Promo Booster | €21.69 | +640.3% since 2026-12-24 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=889063) |
+| 📈 | Teemo, Scout (foil) | €822.64 | +48.3% since 2026-12-24 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=856102) |
 
 ⭐ = on your watchlist. Thresholds are set in `config.json`.
