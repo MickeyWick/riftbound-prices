@@ -1,8 +1,8 @@
-Riftbound price alerts for **2026-12-25** (Cardmarket trend price)
+Riftbound price alerts for **2026-12-26** (Cardmarket trend price)
 
 | | Card | Price | Change | Link |
 |---|---|---|---|---|
-| 📈 | Unleashed Nexus Night Promo Booster | €21.69 | +640.3% since 2026-12-24 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=889063) |
-| 📈 | Teemo, Scout (foil) | €822.64 | +48.3% since 2026-12-24 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=856102) |
+| 📉 | Calm Rune | €19.99 | -80.0% since 2026-12-25 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=925853) |
+| 📈 | Chaos Rune | €29.99 | +50.0% since 2026-12-25 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=925883) |
 
 ⭐ = on your watchlist. Thresholds are set in `config.json`.
