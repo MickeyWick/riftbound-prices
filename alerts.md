@@ -1,7 +1,7 @@
-Riftbound price alerts for **2026-12-27** (Cardmarket trend price)
+Riftbound price alerts for **2026-12-28** (Cardmarket trend price)
 
 | | Card | Price | Change | Link |
 |---|---|---|---|---|
-| 📈 | Hidden Blade | €5.42 | +224.6% since 2026-12-26 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=925898) |
+| 📈 | Seraphine, Not Alone (foil) | €169.23 | +44.6% since 2026-12-27 | [Cardmarket](https://www.cardmarket.com/en/Riftbound/Products?idProduct=904078) |
 
 ⭐ = on your watchlist. Thresholds are set in `config.json`.
